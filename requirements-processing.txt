@@ -1,0 +1,4 @@
+# additional packages for the scripts in trxl/processing/
+pyFAI
+seaborn
+marccd @ git+https://github.com/Hekstra-Lab/marccd.git
